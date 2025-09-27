@@ -1,0 +1,8 @@
+/* External CSS: Selector = .external-class, Property = color, Value = blue */
+.external-class {
+  color: blue;
+  font-weight: bold;
+  font-size: 18px;
+  border: 2px solid navy;
+  padding: 8px;
+}

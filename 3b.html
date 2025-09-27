@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Simple Audio & Video Embed</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    .box { margin-bottom: 24px; }
+    video { display:block; width: 640px; max-width:100%; height:auto; }
+  </style>
+</head>
+<body>
+  <h1>Audio & Video examples</h1>
+
+  <!-- VIDEO -->
+  <div class="box">
+    <h2>Video (controls)</h2>
+
+    <!-- Option A: local file (put video.mp4 next to this HTML file) -->
+    <!-- <video controls>
+      <source src="video.mp4" type="video/mp4">
+      <source src="video.webm" type="video/webm">
+      Your browser does not support the video element.
+    </video> -->
+
+    <!-- Option B: external sample (uncomment to try) -->
+    <video controls>
+      <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+      <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+  <div class="box">
+    <h2>Audio (controls)</h2>
+
+   
+    <audio controls>
+      <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+  </div>
+
+  <p>Notes: the <code>controls</code> attribute shows play/pause/seek UI. Provide multiple <code>&lt;source&gt;</code> formats for broader browser support.</p>
+</body>
+</html>

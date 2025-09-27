@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Styles Demo</title>
+
+  <!-- Link to external CSS -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Internal CSS -->
+  <style>
+    /* Internal CSS: Selector = .internal-class, Property = background-color, Value = lightyellow */
+    .internal-class {
+      background-color: lightyellow;
+      padding: 10px;
+      border-radius: 5px;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+  <!-- Inline CSS -->
+  <h1 style="color: red; text-align: center;">
+    Inline Style Example
+  </h1>
+  <!-- Selector = this element, Property = color, Value = red -->
+
+  <!-- Internal CSS -->
+  <p class="internal-class">
+    This paragraph uses internal CSS (class selector).
+  </p>
+
+  <!-- External CSS -->
+  <p class="external-class">
+    This paragraph uses external CSS (linked stylesheet).
+  </p>
+</body>
+</html>

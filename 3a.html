@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>HTML5 Semantic Tags Example</title>
+  <style>
+    body { 
+      font-family: Arial, sans-serif; 
+      margin:0; 
+      padding:0; 
+    }
+
+    header, footer { 
+      background:#004080; 
+      color:white; 
+      padding:15px; 
+      text-align:center; 
+      position:fixed; 
+      width:100%; 
+      left:0; 
+      z-index:1000; 
+    }
+
+    header { top:0; }
+    footer { bottom:0; }
+
+    nav { 
+      background:#eee; 
+      padding:10px; 
+      text-align:center; 
+      margin-top:80px; /* push below fixed header */
+    }
+
+    nav a { 
+      margin:0 10px; 
+      text-decoration:none; 
+      color:#004080; 
+    }
+
+    main { 
+      padding:20px; 
+      display:flex; 
+      margin-bottom:80px; /* give space for footer */
+    }
+
+    article { 
+      flex:2; 
+      padding:15px; 
+      background:#f9f9f9; 
+      margin-right:20px; 
+    }
+
+    aside { 
+      flex:1; 
+      padding:15px; 
+      background:#f1f1f1; 
+    }
+
+    figure { text-align:center; }
+    figcaption { font-style:italic; font-size:14px; }
+
+    section { margin-bottom:20px; }
+
+    .highlight { color:red; font-weight:bold; }
+
+    div.note { 
+      background:#ffffcc; 
+      padding:10px; 
+      border:1px solid #ccc; 
+      margin-top:15px; 
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Welcome to Wildlife Blog</h1>
+    <p><span class="highlight">Exploring</span> the beauty of nature</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#articles">Articles</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Article Section -->
+    <article>
+      <h2>The Lion: King of the Jungle</h2>
+      <section>
+        <p>The <span class="highlight">lion</span> (Panthera leo) is a species in the family Felidae and is a muscular, deep-chested cat with a short, rounded head, a reduced neck, and round ears.</p>
+      </section>
+      <section>
+        <figure>
+          <img src="https://upload.wikimedia.org/wikipedia/commons/7/73/Lion_waiting_in_Namibia.jpg" alt="Lion" width="300">
+          <figcaption>A lion resting in Namibia</figcaption>
+        </figure>
+      </section>
+      <div class="note">
+        <p><strong>Note:</strong> Lions live in groups called prides, and they are known for their loud roars.</p>
+      </div>
+    </article>
+    <aside>
+      <h3>Did You Know?</h3>
+      <p>A lion’s roar can be heard up to 8 kilometers away!</p>
+      <p>Male lions are easily recognized by their mane.</p>
+    </aside>
+  </main>
+  <footer>
+    <p>&copy; 2025 Wildlife Blog | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
